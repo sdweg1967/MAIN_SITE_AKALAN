@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>ООО «АКАЛАН» – бизнес-решения с 2023 года</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>A</text></svg>">
+</head>
+<body>
+    <!-- Фоновые фигуры -->
+    <div class="bg-shapes">
+        <div class="bg-shape bg-shape-1"></div>
+        <div class="bg-shape bg-shape-2"></div>
+        <div class="bg-shape bg-shape-3"></div>
+        <div class="bg-shape bg-shape-4"></div>
+    </div>
+
+    <!-- Шапка -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="AKALAN_LOGO.jpg" alt="АКАЛАН" class="logo-img">
+                    <span class="logo-text">АКАЛАН</span>
+                </a>
+                <div class="nav-links" id="navLinks">
+                    <a href="about.html" class="nav-link">О нас</a>
+                    <a href="services.html" class="nav-link">Услуги</a>
+                    <a href="cases.html" class="nav-link">Кейсы</a>
+                    <a href="blog.html" class="nav-link">Новости</a>
+                    <a href="faq.html" class="nav-link">Вопросы</a>
+                    <a href="contacts.html" class="nav-link">Контакты</a>
+                </div>
+                <div class="nav-actions">
+                    <button class="search-toggle" id="searchToggle" aria-label="Поиск"><i class="fas fa-search"></i></button>
+                    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Меню"><i class="fas fa-bars"></i></button>
+                </div>
+            </nav>
+            <div class="progress-bar-container">
+                <div class="progress-bar" id="progressBar"></div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Хлебные крошки (скрипт заполнит сам) -->
+    <div class="breadcrumbs" id="breadcrumbs">
+        <div class="container">
+            <ul class="breadcrumb-list" id="breadcrumbList"></ul>
+        </div>
+    </div>
+
+    <main>
+        <!-- Герой -->
+        <section class="hero" id="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title">ООО «АКАЛАН»</h1>
+                    <p class="hero-subtitle">Профессиональные бизнес-решения для роста вашей компании</p>
+                    <p class="hero-description">Мы создаём будущее вместе с вами. Инновационные подходы, проверенные методики и индивидуальный подход к каждому клиенту.</p>
+                    <button class="cta-button" id="appointmentBtn"><i class="fas fa-calendar-check"></i> Записаться на консультацию</button>
+                </div>
+                <div class="hero-image">
+                    <div class="image-placeholder">
+                        <div class="floating-shapes">
+                            <div class="shape shape-1"></div>
+                            <div class="shape shape-2"></div>
+                            <div class="shape shape-3"></div>
+                        </div>
+                        <div class="image-text">
+                            <h3>АКАЛАН</h3>
+                            <p>С нами вы достигаете большего</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Услуги -->
+        <section class="services" id="services">
+            <div class="container">
+                <h2 class="section-title">Наши услуги</h2>
+                <p class="section-subtitle">Готовые решения для вашего бизнеса</p>
+                <div class="services-grid">
+                    <div class="service-card" data-category="start">
+                        <div class="service-icon"><i class="fas fa-rocket"></i></div>
+                        <h3 class="service-title">Пакет «Старт»</h3>
+                        <p class="service-description">Одностраничный сайт-визитка с PWA. Устанавливается на телефон как приложение. Форма заявки на email. Адаптив. Домен .ru + хостинг в подарок на 1 год.</p>
+                        <div class="service-footer">
+                            <div class="service-price">18 000 ₽</div>
+                            <button class="service-order-btn cta-button">Заказать</button>
+                        </div>
+                    </div>
+                    <div class="service-card" data-category="business">
+                        <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                        <h3 class="service-title">Пакет «Бизнес»</h3>
+                        <p class="service-description">Многостраничный сайт до 5 страниц (услуги, прайс, галерея, контакты). PWA, форма заявки, карта, галерея. Адаптив. Домен .ru + хостинг в подарок на 1 год.</p>
+                        <div class="service-footer">
+                            <div class="service-price">25 000 ₽</div>
+                            <button class="service-order-btn cta-button">Заказать</button>
+                        </div>
+                    </div>
+                    <div class="service-card" data-category="support">
+                        <div class="service-icon"><i class="fas fa-headset"></i></div>
+                        <h3 class="service-title">Пакет «Поддержка»</h3>
+                        <p class="service-description">Ежемесячные правки до 2 часов, еженедельные бэкапы, консультации, мониторинг доступности. Абонемент.</p>
+                        <div class="service-footer">
+                            <div class="service-price">3 500 ₽/мес</div>
+                            <button class="service-order-btn cta-button">Заказать</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Кейсы -->
+        <section class="cases" id="cases">
+            <div class="container">
+                <h2 class="section-title">Примеры наших работ</h2>
+                <p class="section-subtitle">Реальные проекты, которые мы реализовали для клиентов</p>
+                <div class="cases-grid">
+                    <div class="case-card">
+                        <div class="case-image"><img src="https://placehold.co/400x250/6A35FF/white?text=Landing+Page" alt="Лендинг" loading="lazy"></div>
+                        <div class="case-content">
+                            <div class="case-tags"><span class="case-tag">Старт</span><span class="case-tag">Лендинг</span></div>
+                            <h3 class="case-title">Сайт-визитка для студии красоты</h3>
+                            <p class="case-description">Одностраничный сайт с PWA, формой записи и интеграцией с соцсетями.</p>
+                            <a href="#" class="case-link">Смотреть проект <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="case-card">
+                        <div class="case-image"><img src="https://placehold.co/400x250/6A35FF/white?text=Multi-page" alt="Многостраничник" loading="lazy"></div>
+                        <div class="case-content">
+                            <div class="case-tags"><span class="case-tag">Бизнес</span><span class="case-tag">Многостраничник</span></div>
+                            <h3 class="case-title">Корпоративный сайт для IT-компании</h3>
+                            <p class="case-description">5 страниц: услуги, портфолио, блог, контакты, вакансии.</p>
+                            <a href="#" class="case-link">Смотреть проект <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="case-card">
+                        <div class="case-image"><img src="https://placehold.co/400x250/6A35FF/white?text=Support" alt="Поддержка" loading="lazy"></div>
+                        <div class="case-content">
+                            <div class="case-tags"><span class="case-tag">Поддержка</span><span class="case-tag">Абонемент</span></div>
+                            <h3 class="case-title">Ежемесячное обслуживание интернет-магазина</h3>
+                            <p class="case-description">Регулярные обновления, бэкапы, мониторинг, добавление товаров.</p>
+                            <a href="#" class="case-link">Смотреть проект <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О компании -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="about-content">
+                    <div class="about-text">
+                        <h2 class="section-title">О компании АКАЛАН</h2>
+                        <p class="about-description">ООО «АКАЛАН» — динамично развивающаяся компания, основанная в 2023 году. Мы специализируемся на предоставлении комплексных бизнес-решений для компаний среднего и крупного бизнеса.</p>
+                        <p class="about-mission">Наша миссия — помогать компаниям достигать новых высот в бизнесе через внедрение инновационных решений и индивидуальный подход к каждому клиенту.</p>
+                    </div>
+                    <div class="presentation-block">
+                        <h3>Узнайте больше о наших возможностях</h3>
+                        <p>Скачайте подробную презентацию компании с описанием услуг, кейсов и тарифов.</p>
+                        <a href="#" class="cta-button" style="background: white; color: var(--primary-color); border: 2px solid var(--primary-color);"><i class="fas fa-file-pdf"></i> Скачать презентацию</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- О бизнесе -->
+        <section class="business" id="business">
+            <div class="container">
+                <h2 class="section-title">О нашем бизнесе</h2>
+                <p class="section-subtitle">Современный подход к решению бизнес-задач</p>
+                <div class="business-features">
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-rocket"></i></div>
+                        <h3>Инновации</h3>
+                        <p>Мы используем передовые технологии и методики, соответствующие трендам 2026 года.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-shield-alt"></i></div>
+                        <h3>Надёжность</h3>
+                        <p>Гарантируем выполнение обязательств и защиту интересов наших клиентов.</p>
+                    </div>
+                    <div class="feature">
+                        <div class="feature-icon"><i class="fas fa-balance-scale"></i></div>
+                        <h3>Этика</h3>
+                        <p>Строим прозрачные и честные отношения с партнёрами и клиентами.</p>
+                    </div>
+                </div>
+                <div class="business-model">
+                    <h3>Наша бизнес-модель</h3>
+                    <p>Мы работаем по гибкой модели сотрудничества, которая адаптируется под потребности клиента. От разовых консультаций до полного аутсорсинга бизнес-процессов.</p>
+                    <ul class="model-list">
+                        <li><i class="fas fa-check-circle"></i> Индивидуальный подход к каждому проекту</li>
+                        <li><i class="fas fa-check-circle"></i> Прозрачное ценообразование</li>
+                        <li><i class="fas fa-check-circle"></i> Поэтапная оплата по результатам</li>
+                        <li><i class="fas fa-check-circle"></i> Пост-проектное сопровождение</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Блог -->
+        <section class="blog" id="blog">
+            <div class="container">
+                <h2 class="section-title">Последние новости</h2>
+                <p class="section-subtitle">Будьте в курсе наших событий</p>
+                <div class="blog-grid">
+                    <article class="blog-card">
+                        <div class="blog-image"><img src="https://placehold.co/400x250/6A35FF/white?text=Новость+1" alt="Новость" loading="lazy"></div>
+                        <div class="blog-content">
+                            <div class="blog-meta"><span class="blog-date"><i class="far fa-calendar-alt"></i> 12.02.2026</span><span class="blog-category">Новости</span></div>
+                            <h3 class="blog-title">АКАЛАН стал партнёром Яндекса</h3>
+                            <p class="blog-excerpt">Мы официально вошли в партнёрскую сеть Яндекса и готовы предложить клиентам новые возможности.</p>
+                            <a href="#" class="blog-link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image"><img src="https://placehold.co/400x250/6A35FF/white?text=Новость+2" alt="Новость" loading="lazy"></div>
+                        <div class="blog-content">
+                            <div class="blog-meta"><span class="blog-date"><i class="far fa-calendar-alt"></i> 05.02.2026</span><span class="blog-category">События</span></div>
+                            <h3 class="blog-title">Участвуем в форуме «Будущее бизнеса 2026»</h3>
+                            <p class="blog-excerpt">Приглашаем на наш стенд: консультации экспертов, розыгрыш призов и специальные предложения.</p>
+                            <a href="#" class="blog-link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card">
+                        <div class="blog-image"><img src="https://placehold.co/400x250/6A35FF/white?text=Новость+3" alt="Новость" loading="lazy"></div>
+                        <div class="blog-content">
+                            <div class="blog-meta"><span class="blog-date"><i class="far fa-calendar-alt"></i> 28.01.2026</span><span class="blog-category">Аналитика</span></div>
+                            <h3 class="blog-title">Тренды 2026: куда движется рынок консалтинга</h3>
+                            <p class="blog-excerpt">Делимся исследованием и прогнозами на основе опыта наших клиентов.</p>
+                            <a href="#" class="blog-link">Читать далее <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq" id="faq">
+            <div class="container">
+                <h2 class="section-title">Часто задаваемые вопросы</h2>
+                <p class="section-subtitle">Ответы на самые популярные вопросы</p>
+                <div class="faq-grid">
+                    <div class="faq-item">
+                        <div class="faq-question"><h3>Какие услуги вы предоставляете?</h3><span class="faq-icon"><i class="fas fa-plus"></i></span></div>
+                        <div class="faq-answer"><p>Мы предоставляем комплексные бизнес-решения: консалтинг, управление проектами, аналитику и развитие партнёрских программ.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question"><h3>Как проходит консультация?</h3><span class="faq-icon"><i class="fas fa-plus"></i></span></div>
+                        <div class="faq-answer"><p>Вы оставляете заявку на сайте, мы связываемся с вами в течение 24 часов, уточняем задачу и предлагаем время для встречи (онлайн или в офисе).</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question"><h3>Сколько стоят услуги?</h3><span class="faq-icon"><i class="fas fa-plus"></i></span></div>
+                        <div class="faq-answer"><p>Стоимость зависит от сложности и объёма работ. Мы предлагаем прозрачное ценообразование: от 35 000 ₽ за аналитику, от 50 000 ₽ за консалтинг.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question"><h3>Работаете с НДС?</h3><span class="faq-icon"><i class="fas fa-plus"></i></span></div>
+                        <div class="faq-answer"><p>Да, мы работаем с НДС. Заключаем договор, предоставляем закрывающие документы.</p></div>
+                    </div>
+                    <div class="faq-item">
+                        <div class="faq-question"><h3>Какие гарантии?</h3><span class="faq-icon"><i class="fas fa-plus"></i></span></div>
+                        <div class="faq-answer"><p>Мы гарантируем выполнение работ в срок и в соответствии с техническим заданием. Все обязательства закреплены в договоре.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Модальное окно -->
+    <div class="modal-overlay" id="modalOverlay">
+        <div class="modal">
+            <div class="modal-header">
+                <h3>Записаться на консультацию</h3>
+                <button class="close-modal" id="closeModal"><i class="fas fa-times"></i></button>
+            </div>
+            <div class="modal-body">
+                <p>Оставьте свои контактные данные, и наш специалист свяжется с вами в течение 24 часов.</p>
+                <form class="appointment-form" id="appointmentForm">
+                    <div class="form-group"><label for="name">Ваше имя *</label><input type="text" id="name" required></div>
+                    <div class="form-group"><label for="phone">Номер телефона *</label><input type="tel" id="phone" required></div>
+                    <div class="form-group"><label for="email">Email *</label><input type="email" id="email" required></div>
+                    <div class="form-group"><label for="service">Интересующая услуга</label>
+                        <select id="service">
+                            <option value="">Выберите услугу</option>
+                            <option value="start">Пакет «Старт»</option>
+                            <option value="business">Пакет «Бизнес»</option>
+                            <option value="support">Пакет «Поддержка»</option>
+                        </select>
+                    </div>
+                    <div class="form-group"><label for="message">Сообщение</label><textarea id="message" rows="3" placeholder="Опишите кратко вашу задачу..."></textarea></div>
+                    <button type="submit" class="submit-btn"><i class="fas fa-paper-plane"></i> Отправить заявку</button>
+                    <p class="form-note">Нажимая кнопку, вы соглашаетесь с обработкой персональных данных</p>
+                </form>
+                <div class="alternative-contact">
+                    <p>Или свяжитесь с нами напрямую:</p>
+                    <div class="contact-methods">
+                        <a href="mailto:akalan.HQ@yandex.ru" class="contact-method"><i class="fas fa-envelope"></i> akalan.HQ@yandex.ru</a>
+                        <a href="tel:+78001234567" class="contact-method"><i class="fas fa-phone"></i> +7 (800) 123-45-67</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Exit popup -->
+    <div class="exit-popup" id="exitPopup">
+        <div class="exit-popup-content">
+            <button class="exit-popup-close" id="closeExitPopup"><i class="fas fa-times"></i></button>
+            <div class="exit-popup-body">
+                <h3>Не уходите!</h3>
+                <p>Получите скидку 10% на первый заказ или скачайте презентацию компании прямо сейчас.</p>
+                <div class="exit-popup-actions">
+                    <button class="cta-button" id="exitDiscountBtn">Хочу скидку</button>
+                    <a href="#" class="exit-presentation-link">Скачать презентацию <i class="fas fa-file-pdf"></i></a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Cookie consent -->
+    <div class="cookie-consent" id="cookieConsent">
+        <div class="cookie-content">
+            <p>Мы используем файлы cookie для улучшения работы сайта. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="legal.html#privacy">политикой конфиденциальности</a>.</p>
+            <button class="cookie-btn" id="acceptCookies">Принять</button>
+        </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast-notification" id="toast">Email скопирован</div>
+
+    <!-- Подвал -->
+    <footer class="footer" id="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <div class="footer-logo"><div class="logo-icon">A</div><div class="footer-logo-text"><h3>ООО «АКАЛАН»</h3><p>Бизнес-решения будущего</p></div></div>
+                    <p class="footer-description">Компания, которая создаёт будущее бизнеса уже сегодня. Профессионализм, инновации и результат.</p>
+                    <ul class="footer-links">
+                        <li><a href="about.html">О компании</a></li>
+                        <li><a href="about.html#mission">Наша миссия</a></li>
+                        <li><a href="about.html#team">Команда</a></li>
+                        <li><a href="about.html#history">История</a></li>
+                        <li><a href="about.html#strategy">Стратегия</a></li>
+                        <li><a href="about.html#governance">Корпоративное управление</a></li>
+                        <li><a href="legal.html#reports">Отчётность</a></li>
+                        <li><a href="legal.html#investors">Инвесторам</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Правовая информация</h4>
+                    <ul class="footer-links">
+                        <li><a href="legal.html#privacy">Политика конфиденциальности</a></li>
+                        <li><a href="legal.html#docs">Правовые документы</a></li>
+                        <li><a href="legal.html#copyright">Правообладателям</a></li>
+                        <li><a href="legal.html#advisory">Консультативный совет</a></li>
+                        <li><a href="legal.html#ethics">Правила корпоративной этики</a></li>
+                        <li><a href="suppliers.html">Поставщикам</a></li>
+                        <li><a href="accredited.html">Аккредитованные IT-компании</a></li>
+                        <li><a href="certificates.html">Сертификация</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Поддержка и сервисы</h4>
+                    <ul class="footer-links">
+                        <li><a href="services.html">Услуги</a></li>
+                        <li><a href="business.html">О бизнесе</a></li>
+                        <li><a href="career.html">Карьера</a></li>
+                        <li><a href="career.html#vacancies">Вакансии</a></li>
+                        <li><a href="career.html#internship">Стажировка</a></li>
+                        <li><a href="support.html#faq">FAQ</a></li>
+                        <li><a href="support.html#tech">Техническая поддержка</a></li>
+                        <li><a href="support.html#feedback">Обратная связь</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Контакты</h4>
+                    <div class="contact-info">
+                        <div class="contact-item"><i class="fas fa-phone"></i><div><p>Телефон</p><a href="tel:+78001234567">+7 (800) 123-45-67</a></div></div>
+                        <div class="contact-item"><i class="fas fa-envelope"></i><div><p>Почта</p><div style="display: flex; align-items: center; gap: 8px;"><a href="mailto:akalan.HQ@yandex.ru">akalan.HQ@yandex.ru</a><button class="copy-email-btn" title="Скопировать email" data-email="akalan.HQ@yandex.ru"><i class="far fa-copy"></i></button></div></div></div>
+                        <div class="contact-item"><i class="fas fa-clock"></i><div><p>График работы</p><span>Пн-Пт: 8:00 – 22:00</span></div></div>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="VK"><i class="fab fa-vk"></i></a>
+                        <a href="#" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Telegram"><i class="fab fa-telegram"></i></a>
+                        <a href="#" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Rutube"><i class="fas fa-play-circle"></i></a>
+                        <a href="#" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Макс"><i class="fas fa-star"></i></a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom-row">
+                <div class="footer-legal">
+                    <span>&copy; 2023–2026 ООО «АКАЛАН». Все права защищены.</span>
+                    <a href="legal.html#privacy">Политика конфиденциальности</a>
+                    <span class="ogrn">ОГРН 1234567890123</span>
+                    <span class="inn">ИНН 7712345678</span>
+                    <span class="kpp">КПП 771201001</span>
+                    <span class="okpo">ОКПО 12345678</span>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
